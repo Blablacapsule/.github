@@ -53,6 +53,7 @@ Tape ton ancien pseudo sur [blablacapsule.com](https://blablacapsule.com/). La c
 - [Les 29 easter eggs](https://blablacapsule.com/blablaland/easter-eggs/)
 - [La toute première version](https://blablacapsule.com/blablaland/v1/), de 2004 à 2008
 - [Les rétros](https://blablacapsule.com/retros/), les copies du jeu faites par des fans
+- [Les listes du jeu, à lire ou à télécharger](https://github.com/Blablacapsule/blablaland) : skins, maps et grades
 
 ### Fait avec le cœur
 
