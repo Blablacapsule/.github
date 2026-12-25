@@ -2,9 +2,9 @@
 
 <a href="https://blablacapsule.com/"><img src="https://blablacapsule.com/img/og.png" alt="La carte des anciens de Blablaland, en forme de cœur" width="640"></a>
 
-# 💜 Blablacapsule
+# 💜 Blablacapsule, l'archive de Blablaland
 
-**L'archive communautaire de Blablaland.**
+**Le jeu de tchat en 2D, de 2004 à 2017.**
 <br>Retrouver ses potes, ses souvenirs et le jeu, des années après.
 
 [**👉 Ouvrir la capsule**](https://blablacapsule.com/)
@@ -46,7 +46,8 @@ Tape ton ancien pseudo sur [blablacapsule.com](https://blablacapsule.com/). La c
 
 ### À lire
 
-- [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/) : 84 sujets, chacun avec sa source
+- [L'encyclopédie du jeu](https://blablacapsule.com/blablaland/encyclopedie/) : 86 sujets, chacun avec sa source
+- [Blablaland en chiffres](https://blablacapsule.com/blablaland/chiffres/) : combien de joueurs, jour par jour, de 2008 à 2017
 - [Les 577 skins](https://blablacapsule.com/blablaland/skins/) et [les 306 maps](https://blablacapsule.com/blablaland/maps/), avec leur date de sortie
 - [Les news officielles](https://blablacapsule.com/blablaland/news/), d'avril 2008 à juin 2017
 - [Les 45 grades et leur XP](https://blablacapsule.com/blablaland/xp-et-grades/)
